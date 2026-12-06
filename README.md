@@ -41,6 +41,10 @@ This case study demonstrates how a Project Coordinator can plan, organize, track
 | Estimated budget | ₹5,50,000 |
 | Simulated actual spend | ₹4,98,000 |
 
+## Project Dashboard
+
+![Project Dashboard](project-dashboard.png)
+
 All figures are illustrative practice data, not actual business results. Progress is a simplified estimate based on the practice tracker.
 
 ## Tools Used
